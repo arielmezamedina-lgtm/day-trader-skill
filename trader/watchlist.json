@@ -1,0 +1,16 @@
+{
+  "created_by": "trader-scanner",
+  "created_at": "2026-12-10T03:45:32Z",
+  "mode": "daily",
+  "as_of": null,
+  "universe": 5910,
+  "scanned": 0,
+  "failed": 5910,
+  "source": "yahoo",
+  "filters": {
+    "min_price": 5.0,
+    "min_volume": 1000000
+  },
+  "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
+  "hits": []
+}
